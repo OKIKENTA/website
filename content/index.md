@@ -95,3 +95,5 @@ title: OKI KENTA
 ## 連絡先
 
 info@3zui.jp 
+
+[[JOURNAL/index|記録]]
